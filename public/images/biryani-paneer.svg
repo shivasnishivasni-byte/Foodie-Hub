@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Subz Paneer Dum Biryani">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#F2E2CE"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#252525" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="296" rx="188" ry="88" fill="#B86B35" filter="url(#sh)"/>
+  <ellipse cx="320" cy="248" rx="176" ry="74" fill="#F6E9C9"/>
+  <g fill="#E89D25">
+    <ellipse cx="265" cy="235" rx="16" ry="6" transform="rotate(-22 265 235)"/>
+    <ellipse cx="320" cy="222" rx="16" ry="6" transform="rotate(15 320 222)"/>
+    <ellipse cx="372" cy="240" rx="16" ry="6" transform="rotate(-10 372 240)"/>
+    <ellipse cx="290" cy="264" rx="16" ry="6" transform="rotate(28 290 264)"/>
+    <ellipse cx="348" cy="268" rx="16" ry="6" transform="rotate(-18 348 268)"/>
+  </g>
+  <g fill="#FFE4B5" stroke="#D9822B" stroke-width="2">
+    <rect x="242" y="206" width="32" height="24" rx="5" transform="rotate(-12 258 218)"/>
+    <rect x="330" y="196" width="32" height="24" rx="5" transform="rotate(14 346 208)"/>
+    <rect x="288" y="236" width="34" height="24" rx="5" transform="rotate(-5 305 248)"/>
+    <rect x="364" y="234" width="30" height="22" rx="5" transform="rotate(22 379 245)"/>
+  </g>
+  <g fill="#2E7D32">
+    <ellipse cx="315" cy="194" rx="14" ry="7" transform="rotate(-25 315 194)"/>
+    <ellipse cx="332" cy="196" rx="13" ry="6" transform="rotate(25 332 196)"/>
+  </g>
+  <path d="M168 258c0 54 68 96 152 96s152-42 152-96v24c0 56-68 100-152 100s-152-44-152-100v-24z" fill="#9E5221"/>
+</svg>

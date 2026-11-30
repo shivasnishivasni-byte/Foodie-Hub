@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Crispy Chilli Paneer Dry">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#F6DFD1"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#252525" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="272" rx="196" ry="120" fill="#252525" filter="url(#sh)"/>
+  <ellipse cx="320" cy="256" rx="176" ry="102" fill="#3B2B25"/>
+  <g fill="#D84315">
+    <rect x="218" y="206" width="52" height="40" rx="8" transform="rotate(-12 244 226)"/>
+    <rect x="304" y="186" width="54" height="42" rx="8" transform="rotate(8 331 207)"/>
+    <rect x="382" y="218" width="50" height="40" rx="8" transform="rotate(18 407 238)"/>
+    <rect x="254" y="256" width="54" height="42" rx="8" transform="rotate(6 281 277)"/>
+    <rect x="336" y="254" width="52" height="40" rx="8" transform="rotate(-14 362 274)"/>
+  </g>
+  <g fill="#4CAF50">
+    <rect x="276" y="214" width="24" height="20" rx="4" transform="rotate(20 288 224)"/>
+    <rect x="366" y="204" width="22" height="18" rx="4" transform="rotate(-18 377 213)"/>
+    <rect x="308" y="278" width="24" height="18" rx="4" transform="rotate(10 320 287)"/>
+  </g>
+  <g fill="#FFE082">
+    <circle cx="244" cy="220" r="3"/><circle cx="330" cy="202" r="3"/><circle cx="398" cy="238" r="3"/><circle cx="282" cy="274" r="3"/><circle cx="358" cy="270" r="3"/>
+  </g>
+</svg>

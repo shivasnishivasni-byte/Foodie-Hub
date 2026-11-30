@@ -1,0 +1,21 @@
+{
+  "name": "foodie-hub",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Foodie Hub - Online Food Ordering System built with HTML5, CSS3, JavaScript, Node.js, and Express.js",
+  "main": "server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check public/js/script.js",
+    "lint": "node --check server.js && node --check public/js/script.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2"
+  }
+}

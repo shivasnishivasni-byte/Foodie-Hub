@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Steamed Idli and Medu Vada Platter">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#E7EFE2"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#252525" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <rect x="96" y="106" width="448" height="270" rx="28" fill="#5A9A4E" filter="url(#sh)"/>
+  <circle cx="242" cy="196" r="52" fill="#FFFDF9"/>
+  <circle cx="242" cy="196" r="42" fill="#F5F1E6"/>
+  <circle cx="212" cy="292" r="52" fill="#FFFDF9"/>
+  <circle cx="212" cy="292" r="42" fill="#F5F1E6"/>
+  <circle cx="348" cy="288" r="46" fill="#C97B2E"/>
+  <circle cx="348" cy="288" r="14" fill="#5A9A4E"/>
+  <circle cx="436" cy="204" r="58" fill="#FFFFFF"/>
+  <circle cx="436" cy="204" r="46" fill="#D96B27"/>
+  <circle cx="454" cy="300" r="38" fill="#FFFFFF"/>
+  <circle cx="454" cy="300" r="28" fill="#F4F1EA"/>
+  <circle cx="454" cy="300" r="4" fill="#2E7D32"/>
+</svg>

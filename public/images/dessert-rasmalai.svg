@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Royal Kesar Rasmalai">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F6EAD2"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#252525" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="272" rx="188" ry="118" fill="#C99A49" filter="url(#sh)"/>
+  <ellipse cx="320" cy="256" rx="170" ry="102" fill="#FCE7A2"/>
+  <ellipse cx="264" cy="238" rx="56" ry="38" fill="#FFF8E1"/>
+  <ellipse cx="378" cy="236" rx="54" ry="36" fill="#FFF8E1"/>
+  <ellipse cx="320" cy="288" rx="58" ry="38" fill="#FFF8E1"/>
+  <g fill="#4CAF50">
+    <ellipse cx="262" cy="234" rx="10" ry="4" transform="rotate(-20 262 234)"/>
+    <ellipse cx="376" cy="234" rx="10" ry="4" transform="rotate(20 376 234)"/>
+    <ellipse cx="318" cy="284" rx="10" ry="4" transform="rotate(-12 318 284)"/>
+  </g>
+  <g fill="#E65100">
+    <path d="M258 242c6-4 12-4 16 0" stroke="#E65100" stroke-width="3" fill="none"/>
+    <path d="M372 242c6-4 12-4 16 0" stroke="#E65100" stroke-width="3" fill="none"/>
+    <path d="M314 292c6-4 12-4 16 0" stroke="#E65100" stroke-width="3" fill="none"/>
+  </g>
+</svg>

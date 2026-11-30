@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Lucknowi Mutton Galouti Biryani">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#EFE0CC"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#252525" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="296" rx="188" ry="88" fill="#9C4E1F" filter="url(#sh)"/>
+  <ellipse cx="320" cy="248" rx="176" ry="74" fill="#F9E5B4"/>
+  <g fill="#D97706">
+    <ellipse cx="255" cy="236" rx="18" ry="6" transform="rotate(-18 255 236)"/>
+    <ellipse cx="322" cy="218" rx="18" ry="6" transform="rotate(14 322 218)"/>
+    <ellipse cx="384" cy="242" rx="18" ry="6" transform="rotate(-12 384 242)"/>
+  </g>
+  <g fill="#7C2D12">
+    <ellipse cx="272" cy="222" rx="28" ry="18" transform="rotate(-10 272 222)"/>
+    <ellipse cx="348" cy="224" rx="28" ry="18" transform="rotate(12 348 224)"/>
+    <ellipse cx="312" cy="256" rx="30" ry="18"/>
+  </g>
+  <g fill="#2E7D32">
+    <ellipse cx="310" cy="194" rx="15" ry="7" transform="rotate(-24 310 194)"/>
+    <ellipse cx="328" cy="196" rx="14" ry="7" transform="rotate(24 328 196)"/>
+  </g>
+  <path d="M168 258c0 54 68 96 152 96s152-42 152-96v24c0 56-68 100-152 100s-152-44-152-100v-24z" fill="#823C14"/>
+</svg>

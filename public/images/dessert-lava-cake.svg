@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Belgian Chocolate Lava Cake">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#EFE4DB"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#252525" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="316" rx="196" ry="82" fill="#FFFFFF" filter="url(#sh)"/>
+  <path d="M214 294c0 24 48 42 106 42s106-18 106-42l-18-108c-6-26-42-40-88-40s-82 14-88 40l-18 108z" fill="#3E2723"/>
+  <ellipse cx="320" cy="184" rx="88" ry="30" fill="#4E342E"/>
+  <path d="M276 184c14 14 28 56 44 102 14-46 28-88 44-102-18-12-68-12-88 0z" fill="#6D331B"/>
+  <ellipse cx="320" cy="310" rx="54" ry="18" fill="#6D331B"/>
+  <circle cx="384" cy="284" r="34" fill="#FFF8E7"/>
+  <circle cx="248" cy="306" r="14" fill="#E63946"/>
+  <ellipse cx="262" cy="298" rx="12" ry="6" fill="#2E7D32" transform="rotate(-25 262 298)"/>
+</svg>

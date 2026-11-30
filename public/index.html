@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodie Hub — Delicious Food, Delivered Fresh!</title>
+    <meta
+      name="description"
+      content="Order fresh pizzas, gourmet burgers, Hyderabadi biryani, South Indian classics, Indo-Chinese bowls, and desserts online with Foodie Hub."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="/images/fallback-dish.svg" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- Top Navigation Bar (Strict 3-Zone Contract) -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#home" class="brand-wordmark">Foodie Hub</a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="cart-trigger"
+            id="openCartBtn"
+            aria-label="Open shopping cart"
+          >
+            <svg
+              class="icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="cart-label">Cart</span>
+            <span class="cart-count tabular-nums" id="headerCartCount">0</span>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation" hidden>
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#menu" class="mobile-nav-link">Menu</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker">Freshly prepared · Delivered in 35 mins · Free delivery above ₹499</p>
+            <h1 class="hero-title">Delicious Food, Delivered Fresh!</h1>
+            <p class="hero-subtitle">
+              Your favourite meals are just one click away. Handcrafted wood-fired pizzas,
+              aromatic Hyderabadi dum biryani, crispy dosas, and gourmet desserts brought hot to
+              your doorstep.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#menu" class="btn btn-primary" id="heroOrderNowBtn">Order Now</a>
+              <a href="#categories" class="btn btn-secondary">Explore Menu</a>
+            </div>
+            <dl class="hero-metrics">
+              <div class="metric-item">
+                <dt>Average Delivery</dt>
+                <dd class="tabular-nums">28 mins</dd>
+              </div>
+              <div class="metric-item">
+                <dt>Customer Rating</dt>
+                <dd class="tabular-nums">4.8 / 5.0</dd>
+              </div>
+              <div class="metric-item">
+                <dt>Curated Dishes</dt>
+                <dd class="tabular-nums">18+ Fresh</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-visual-grid" aria-label="Featured dishes showcase">
+            <figure class="hero-card hero-card-main">
+              <img
+                src="/images/biryani-hyderabadi.jpg"
+                alt="Hyderabadi Chicken Dum Biryani served in copper handi"
+                referrerpolicy="no-referrer"
+              />
+              <figcaption class="hero-card-caption">
+                <span class="caption-cat">Bestseller · Biryani</span>
+                <strong>Hyderabadi Chicken Dum Biryani — ₹349</strong>
+              </figcaption>
+            </figure>
+            <div class="hero-card-stack">
+              <figure class="hero-card hero-card-sub">
+                <img
+                  src="/images/pizza-margherita.jpg"
+                  alt="Artisanal wood-fired Margherita pizza"
+                  referrerpolicy="no-referrer"
+                />
+                <figcaption class="hero-card-caption">
+                  <span class="caption-cat">Pizza · 4.8 ★</span>
+                  <strong>Wood-Fired Margherita</strong>
+                </figcaption>
+              </figure>
+              <figure class="hero-card hero-card-sub">
+                <img
+                  src="/images/burger-smash.jpg"
+                  alt="Crispy Double Smash Burger on brioche bun"
+                  referrerpolicy="no-referrer"
+                />
+                <figcaption class="hero-card-caption">
+                  <span class="caption-cat">Burger · 4.9 ★</span>
+                  <strong>Crispy Double Smash</strong>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Categories Section -->
+      <section class="section categories-section" id="categories">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Popular Categories</h2>
+              <p class="section-subtitle">
+                Choose a cuisine to filter our kitchen menu instantly.
+              </p>
+            </div>
+          </div>
+
+          <div class="categories-grid" id="categoriesGrid">
+            <button type="button" class="category-card" data-category="Pizza">
+              <div class="category-thumb">
+                <img src="/images/pizza-margherita.jpg" alt="Pizza" referrerpolicy="no-referrer" />
+              </div>
+              <span class="category-name">Pizza</span>
+              <span class="category-meta">3 dishes</span>
+            </button>
+
+            <button type="button" class="category-card" data-category="Burger">
+              <div class="category-thumb">
+                <img src="/images/burger-smash.jpg" alt="Burger" referrerpolicy="no-referrer" />
+              </div>
+              <span class="category-name">Burger</span>
+              <span class="category-meta">3 dishes</span>
+            </button>
+
+            <button type="button" class="category-card" data-category="Biryani">
+              <div class="category-thumb">
+                <img src="/images/biryani-hyderabadi.jpg" alt="Biryani" referrerpolicy="no-referrer" />
+              </div>
+              <span class="category-name">Biryani</span>
+              <span class="category-meta">3 dishes</span>
+            </button>
+
+            <button type="button" class="category-card" data-category="South Indian">
+              <div class="category-thumb">
+                <img src="/images/south-masala-dosa.jpg" alt="South Indian" referrerpolicy="no-referrer" />
+              </div>
+              <span class="category-name">South Indian</span>
+              <span class="category-meta">3 dishes</span>
+            </button>
+
+            <button type="button" class="category-card" data-category="Chinese">
+              <div class="category-thumb">
+                <img src="/images/chinese-hakka-noodles.jpg" alt="Chinese" referrerpolicy="no-referrer" />
+              </div>
+              <span class="category-name">Chinese</span>
+              <span class="category-meta">3 dishes</span>
+            </button>
+
+            <button type="button" class="category-card" data-category="Desserts">
+              <div class="category-thumb">
+                <img src="/images/dessert-gulab-jamun.jpg" alt="Desserts" referrerpolicy="no-referrer" />
+              </div>
+              <span class="category-name">Desserts</span>
+              <span class="category-meta">3 dishes</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured & Best-Selling Dishes -->
+      <section class="section featured-section" id="featured">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Featured &amp; Best-Selling Dishes</h2>
+              <p class="section-subtitle">
+                Chef favourites ordered most often by our guests this week.
+              </p>
+            </div>
+            <a href="#menu" class="text-link">View all 18 dishes &rarr;</a>
+          </div>
+
+          <div class="food-grid" id="featuredGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Full Interactive Food Menu -->
+      <section class="section menu-section" id="menu">
+        <div class="container">
+          <div class="section-header menu-header">
+            <div>
+              <h2 class="section-title">Explore Full Menu</h2>
+              <p class="section-subtitle">
+                Search by dish name or filter across six freshly prepared kitchen categories.
+              </p>
+            </div>
+
+            <div class="search-box">
+              <svg
+                class="search-icon"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search pizza, biryani, dosa, noodles..."
+                aria-label="Search food items"
+              />
+              <button
+                type="button"
+                id="clearSearchBtn"
+                class="clear-search-btn"
+                aria-label="Clear search"
+                hidden
+              >
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="filter-bar" id="categoryFilterBar" role="tablist" aria-label="Food categories">
+            <button type="button" class="filter-tab active" data-filter="All" role="tab" aria-selected="true">
+              All
+            </button>
+            <button type="button" class="filter-tab" data-filter="Pizza" role="tab" aria-selected="false">
+              Pizza
+            </button>
+            <button type="button" class="filter-tab" data-filter="Burger" role="tab" aria-selected="false">
+              Burger
+            </button>
+            <button type="button" class="filter-tab" data-filter="Biryani" role="tab" aria-selected="false">
+              Biryani
+            </button>
+            <button type="button" class="filter-tab" data-filter="South Indian" role="tab" aria-selected="false">
+              South Indian
+            </button>
+            <button type="button" class="filter-tab" data-filter="Chinese" role="tab" aria-selected="false">
+              Chinese
+            </button>
+            <button type="button" class="filter-tab" data-filter="Desserts" role="tab" aria-selected="false">
+              Desserts
+            </button>
+          </div>
+
+          <p class="menu-status-line" id="menuStatusLine">Showing 18 dishes</p>
+
+          <!-- Food Catalog Grid -->
+          <div class="food-grid" id="menuGrid" aria-live="polite"></div>
+
+          <!-- Empty / Error State -->
+          <div class="empty-state" id="menuEmptyState" hidden>
+            <h3>No matching dishes found</h3>
+            <p>Try searching for another dish or reset the category filter.</p>
+            <button type="button" class="btn btn-primary" id="resetFiltersBtn">
+              Reset Filters
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us & Customer Reviews -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="about-split">
+            <div class="about-copy">
+              <h2 class="section-title">Crafted Fresh at Foodie Hub</h2>
+              <p class="about-lead">
+                Foodie Hub brings neighbourhood favourites and heritage recipes together under one
+                dependable kitchen roof—cooked to order and delivered hot to your table.
+              </p>
+              <p class="about-body">
+                Every pizza crust is hand-stretched, every Hyderabadi biryani pot is sealed for
+                slow dum cooking, and our South Indian batters are stone-ground fresh each morning.
+                With transparent Rupee pricing, Cash on Delivery convenience, and instant cart
+                controls, ordering a great meal takes less than a minute.
+              </p>
+              <div class="about-highlights">
+                <div class="highlight-block">
+                  <h3>Fresh Ingredients</h3>
+                  <p>Locally sourced produce, whole spices, and zero artificial preservatives.</p>
+                </div>
+                <div class="highlight-block">
+                  <h3>35-Minute Dispatch</h3>
+                  <p>Insulated food-grade packaging keeps dishes piping hot on arrival.</p>
+                </div>
+                <div class="highlight-block">
+                  <h3>Simple COD Checkout</h3>
+                  <p>Pay comfortably in cash at your doorstep with verified order tracking.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="reviews-column">
+              <h3 class="reviews-heading">What Customers Say</h3>
+              <div class="reviews-list">
+                <article class="review-card">
+                  <div class="review-meta">
+                    <strong>Ananya Nair</strong>
+                    <span>Indiranagar · Ordered Hyderabadi Biryani</span>
+                  </div>
+                  <p class="review-quote">
+                    “The dum biryani arrived steaming hot with distinct saffron grains and crisp
+                    onions. Easily our Friday dinner staple.”
+                  </p>
+                  <div class="review-rating tabular-nums" aria-label="5 out of 5 stars">★★★★★ 5.0</div>
+                </article>
+
+                <article class="review-card">
+                  <div class="review-meta">
+                    <strong>Rohan Deshmukh</strong>
+                    <span>Koramangala · Ordered Double Smash Burger</span>
+                  </div>
+                  <p class="review-quote">
+                    “Brioche bun stayed crisp and the spiced mayo balanced the cheddar perfectly.
+                    Checkout with Cash on Delivery took 20 seconds.”
+                  </p>
+                  <div class="review-rating tabular-nums" aria-label="4.9 out of 5 stars">★★★★★ 4.9</div>
+                </article>
+
+                <article class="review-card">
+                  <div class="review-meta">
+                    <strong>Meera Krishnan</strong>
+                    <span>HSR Layout · Ordered Ghee Roast Masala Dosa</span>
+                  </div>
+                  <p class="review-quote">
+                    “Authentic sambar and fresh coconut chutney just like a classic tiffin room.
+                    Adding items and adjusting quantities is super smooth.”
+                  </p>
+                  <div class="review-rating tabular-nums" aria-label="4.8 out of 5 stars">★★★★★ 4.8</div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Recent Orders Section -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h2 class="section-title">Contact Foodie Hub</h2>
+              <p class="section-subtitle">
+                Questions about bulk orders, delivery zones, or catering? Reach our kitchen team
+                directly.
+              </p>
+
+              <dl class="contact-details">
+                <div class="contact-row">
+                  <dt>Email</dt>
+                  <dd><a href="mailto:hello@foodiehub.in">hello@foodiehub.in</a></dd>
+                </div>
+                <div class="contact-row">
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+919876543210">+91 98765 43210</a></dd>
+                </div>
+                <div class="contact-row">
+                  <dt>Kitchen Address</dt>
+                  <dd>42 Spice Lane, 100 Feet Road, Indiranagar, Bengaluru 560038</dd>
+                </div>
+                <div class="contact-row">
+                  <dt>Hours</dt>
+                  <dd>Monday – Sunday, 10:00 AM – 11:30 PM</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="orders-preview-card">
+              <div class="orders-preview-header">
+                <div>
+                  <h3>Recent Placed Orders</h3>
+                  <p>Live orders stored on the server in <code>data/orders.json</code>.</p>
+                </div>
+                <button type="button" class="btn btn-secondary" id="refreshOrdersBtn">
+                  Refresh Orders
+                </button>
+              </div>
+              <div class="recent-orders-list" id="recentOrdersList">
+                <p class="muted-note">Loading recent orders...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-wordmark footer-logo">Foodie Hub</a>
+          <p>
+            Freshly cooked meals, transparent Indian Rupee pricing, and reliable doorstep delivery
+            every day.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Food Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-links">
+            <li>hello@foodiehub.in</li>
+            <li>+91 98765 43210</li>
+            <li>Indiranagar, Bengaluru</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#contact" class="social-link" aria-label="Foodie Hub on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Foodie Hub on Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Foodie Hub on X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l16 16"></path>
+                <path d="M20 4L4 20"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Foodie Hub. All rights reserved.</p>
+        <p>Cash on Delivery available across Bengaluru.</p>
+      </div>
+    </footer>
+
+    <!-- Backdrop for Drawers & Modals -->
+    <div class="overlay-backdrop" id="overlayBackdrop" hidden></div>
+
+    <!-- Slide-Over Shopping Cart Drawer -->
+    <aside
+      class="cart-drawer"
+      id="cartDrawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cartDrawerTitle"
+      hidden
+    >
+      <div class="drawer-header">
+        <div>
+          <h2 id="cartDrawerTitle">Your Cart</h2>
+          <p class="drawer-subtitle" id="drawerItemCountText">0 items</p>
+        </div>
+        <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="Close cart">
+          &times;
+        </button>
+      </div>
+
+      <div class="drawer-body" id="cartItemsContainer"></div>
+
+      <div class="drawer-footer" id="cartDrawerFooter" hidden>
+        <div class="summary-rows">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span class="tabular-nums" id="cartSubtotal">₹0</span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery Fee</span>
+            <span class="tabular-nums" id="cartDeliveryFee">₹40</span>
+          </div>
+          <p class="delivery-hint" id="deliveryHintText"></p>
+          <div class="summary-row summary-total">
+            <span>Total</span>
+            <strong class="tabular-nums" id="cartTotal">₹0</strong>
+          </div>
+        </div>
+
+        <div class="drawer-actions">
+          <button type="button" class="btn btn-primary btn-full" id="proceedToCheckoutBtn">
+            Proceed to Checkout
+          </button>
+          <button type="button" class="btn btn-ghost btn-full" id="clearCartBtn">
+            Clear Cart
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Checkout & Order Confirmation Modal -->
+    <section
+      class="checkout-modal"
+      id="checkoutModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="checkoutModalTitle"
+      hidden
+    >
+      <div class="checkout-modal-inner">
+        <div class="drawer-header">
+          <div>
+            <h2 id="checkoutModalTitle">Checkout</h2>
+            <p class="drawer-subtitle">Complete your delivery details to place your order.</p>
+          </div>
+          <button
+            type="button"
+            class="icon-close-btn"
+            id="closeCheckoutBtn"
+            aria-label="Close checkout"
+          >
+            &times;
+          </button>
+        </div>
+
+        <!-- Step 1: Checkout Form + Order Summary -->
+        <div class="checkout-body" id="checkoutFormView">
+          <div class="checkout-columns">
+            <form id="checkoutForm" class="checkout-form" novalidate>
+              <div class="form-alert" id="checkoutErrorBanner" role="alert" hidden></div>
+
+              <div class="form-group">
+                <label for="customerName">Full Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="customerName"
+                  name="fullName"
+                  placeholder="e.g. Aarav Sharma"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="nameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="customerPhone">Phone Number <span aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="customerPhone"
+                  name="phone"
+                  placeholder="10-digit mobile number (e.g. 9876543210)"
+                  autocomplete="tel"
+                  required
+                />
+                <span class="field-error" id="phoneError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="customerAddress">Delivery Address <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="customerAddress"
+                  name="address"
+                  rows="3"
+                  placeholder="Flat / House No., Street, Landmark, Area, PIN"
+                  autocomplete="street-address"
+                  required
+                ></textarea>
+                <span class="field-error" id="addressError"></span>
+              </div>
+
+              <fieldset class="payment-fieldset">
+                <legend>Payment Option</legend>
+                <label class="payment-option selected">
+                  <input type="radio" name="paymentMethod" value="COD" checked />
+                  <div>
+                    <strong>Cash on Delivery (COD)</strong>
+                    <span>Pay safely at your doorstep when your order arrives.</span>
+                  </div>
+                </label>
+              </fieldset>
+
+              <button type="submit" class="btn btn-primary btn-full" id="placeOrderBtn">
+                Place Order
+              </button>
+            </form>
+
+            <div class="checkout-summary-panel">
+              <h3>Order Summary</h3>
+              <ul class="checkout-items-list" id="checkoutItemsList"></ul>
+              <div class="summary-rows checkout-totals">
+                <div class="summary-row">
+                  <span>Subtotal</span>
+                  <span class="tabular-nums" id="checkoutSubtotal">₹0</span>
+                </div>
+                <div class="summary-row">
+                  <span>Delivery Fee</span>
+                  <span class="tabular-nums" id="checkoutDeliveryFee">₹0</span>
+                </div>
+                <div class="summary-row summary-total">
+                  <span>Total Amount</span>
+                  <strong class="tabular-nums" id="checkoutTotal">₹0</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Order Confirmation View -->
+        <div class="order-confirmation" id="orderConfirmationView" hidden>
+          <div class="confirmation-icon" aria-hidden="true">&#10003;</div>
+          <h3>Order Confirmed!</h3>
+          <p class="confirmation-message">
+            Thank you for ordering with Foodie Hub. Our kitchen has started preparing your meal.
+          </p>
+
+          <div class="receipt-card" id="orderReceiptCard">
+            <div class="receipt-row">
+              <span>Order ID</span>
+              <strong class="tabular-nums" id="confirmedOrderId"></strong>
+            </div>
+            <div class="receipt-row">
+              <span>Customer</span>
+              <strong id="confirmedCustomerName"></strong>
+            </div>
+            <div class="receipt-row">
+              <span>Phone</span>
+              <span class="tabular-nums" id="confirmedPhone"></span>
+            </div>
+            <div class="receipt-row">
+              <span>Delivery Address</span>
+              <span id="confirmedAddress"></span>
+            </div>
+            <div class="receipt-row">
+              <span>Payment Method</span>
+              <span id="confirmedPayment">Cash on Delivery</span>
+            </div>
+            <ul class="receipt-items" id="confirmedItemsList"></ul>
+            <div class="receipt-row receipt-total">
+              <span>Order Total</span>
+              <strong class="tabular-nums" id="confirmedTotal"></strong>
+            </div>
+          </div>
+
+          <div class="confirmation-actions">
+            <button type="button" class="btn btn-primary" id="continueOrderingBtn">
+              Order More Food
+            </button>
+            <a href="#contact" class="btn btn-secondary" id="viewOrdersAfterCheckoutBtn">
+              View Recent Orders
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+      <span id="toastMessage">Added to cart</span>
+      <button type="button" class="toast-action" id="toastViewCartBtn">View Cart</button>
+    </div>
+
+    <script src="/js/script.js"></script>
+  </body>
+</html>

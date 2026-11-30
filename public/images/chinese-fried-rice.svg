@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Burnt Garlic Schezwan Fried Rice">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#EFE0D4"/>
+    </radialGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#252525" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="274" rx="188" ry="118" fill="#252525" filter="url(#sh)"/>
+  <ellipse cx="320" cy="252" rx="166" ry="96" fill="#E67E45"/>
+  <g fill="#FFF3E0">
+    <ellipse cx="248" cy="236" rx="12" ry="5" transform="rotate(-24 248 236)"/>
+    <ellipse cx="305" cy="214" rx="12" ry="5" transform="rotate(15 305 214)"/>
+    <ellipse cx="372" cy="230" rx="12" ry="5" transform="rotate(-12 372 230)"/>
+    <ellipse cx="284" cy="270" rx="12" ry="5" transform="rotate(25 284 270)"/>
+    <ellipse cx="354" cy="274" rx="12" ry="5" transform="rotate(-18 354 274)"/>
+  </g>
+  <g fill="#4CAF50">
+    <circle cx="278" cy="234" r="8"/><circle cx="342" cy="222" r="8"/><circle cx="394" cy="256" r="8"/><circle cx="248" cy="264" r="8"/><circle cx="320" cy="264" r="8"/>
+  </g>
+  <g fill="#F4A261">
+    <rect x="292" y="236" width="16" height="12" rx="3"/><rect x="358" y="246" width="16" height="12" rx="3"/><rect x="262" y="244" width="16" height="12" rx="3"/>
+  </g>
+  <line x1="418" y1="120" x2="544" y2="210" stroke="#7F4F24" stroke-width="9" stroke-linecap="round"/>
+  <line x1="434" y1="108" x2="556" y2="196" stroke="#7F4F24" stroke-width="9" stroke-linecap="round"/>
+</svg>
